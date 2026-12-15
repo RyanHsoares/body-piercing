@@ -1,0 +1,9 @@
+// Configuração para publicar este site estático no Cloudflare (Workers com arquivos estáticos).
+// O "name" precisa ser igual ao nome do projeto no painel do Cloudflare.
+{
+  "name": "body-piercing",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./"
+  }
+}
