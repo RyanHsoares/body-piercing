@@ -12,14 +12,14 @@
 <meta property="og:title" content="Body Piercing · Isabely Silva">
 <meta property="og:description" content="Perfurações em titânio e aço cirúrgico no Centro de Itabira. Joia inclusa. Chame no WhatsApp.">
 <meta property="og:url" content="https://body-piercing.ryhs.workers.dev/">
-<meta property="og:image" content="https://body-piercing.ryhs.workers.dev/og.jpg?v=20261215h">
+<meta property="og:image" content="https://body-piercing.ryhs.workers.dev/og.jpg?v=20261215i">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://body-piercing.ryhs.workers.dev/og.jpg?v=20261215h">
+<meta name="twitter:image" content="https://body-piercing.ryhs.workers.dev/og.jpg?v=20261215i">
 <link rel="canonical" href="https://body-piercing.ryhs.workers.dev/">
-<link rel="icon" href="fotos/rosa.png?v=20261215h">
+<link rel="icon" href="fotos/rosa.png?v=20261215i">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Domine:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -66,7 +66,7 @@ header{position:sticky;top:0;z-index:5;background:#0b0b0bee;backdrop-filter:blur
 a:focus-visible,button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}}
 
-.hero{background:linear-gradient(#0b0b0bd9,#0b0b0bf2),url("fotos/fundo.jpg?v=20261215h") center 40%/cover;border-bottom:1px solid var(--line);overflow:hidden}
+.hero{background:linear-gradient(#0b0b0bd9,#0b0b0bf2),url("fotos/fundo.jpg?v=20261215i") center 40%/cover;border-bottom:1px solid var(--line);overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .kicker{font-size:17px;font-weight:600;color:var(--soft);margin-bottom:10px}
 .hero h1{margin-bottom:14px}
@@ -211,8 +211,8 @@ footer.site a{color:#fff}
     </div>
 
     <div class="poster" id="precos">
-      <img class="deco rosa" src="fotos/rosa.png?v=20261215h" alt="">
-      <img class="deco caveira" src="fotos/caveira.png?v=20261215h" alt="">
+      <img class="deco rosa" src="fotos/rosa.png?v=20261215i" alt="">
+      <img class="deco caveira" src="fotos/caveira.png?v=20261215i" alt="">
       <div class="prices">
         <h2>Preços</h2>
         <p class="sub">Joia inclusa em toda perfuração</p>
@@ -308,7 +308,7 @@ footer.site a{color:#fff}
   <div class="wrap">
     <div>
       <h2>Cuidados depois do furo</h2>
-      <p class="soft" style="margin-top:14px">Um piercing bem cuidado cicatriza melhor. A Isabely explica tudo no dia, e aqui fica um resumo para você consultar em casa.</p>
+      <p class="soft" style="margin-top:14px">Um piercing bem cuidado cicatriza melhor. Tudo é explicado no dia, e aqui fica um resumo para você consultar em casa.</p>
     </div>
     <ol id="care"></ol>
   </div>
@@ -346,7 +346,7 @@ footer.site a{color:#fff}
 const $=s=>document.querySelector(s);
 /* Número do WhatsApp da Isabely (tirado do cartaz de preços): só dígitos, com 55 e DDD */
 const PHONE='5531975143949';
-const V='20261215h';
+const V='20261215i';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const brl=n=>`R$ ${n},00`;
 
@@ -415,10 +415,10 @@ $('#mat').innerHTML=MATS.map((m,i)=>`<label class="chip"><input type="radio" nam
 
 const CARE=[
  'Lave bem as mãos antes de encostar no piercing.',
- 'Limpe o local como a Isabely orientar, com soro fisiológico e gaze.',
+ 'Limpe o local com soro fisiológico e gaze, como foi orientado no estúdio.',
  'Evite piscina, mar e banheira até cicatrizar.',
- 'Não troque a joia antes da hora. A Isabely avisa quando pode.',
- 'Ficou vermelho, inchado ou com dúvida? Chame a Isabely no WhatsApp.'
+ 'Não troque a joia antes da hora. Pergunte no estúdio quando pode.',
+ 'Ficou vermelho, inchado ou com dúvida? Chame no WhatsApp.'
 ];
 $('#care').innerHTML=CARE.map((c,i)=>`<li><b>${i+1}</b><span>${esc(c)}</span></li>`).join('');
 
